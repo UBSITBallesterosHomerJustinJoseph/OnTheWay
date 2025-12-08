@@ -1,0 +1,133 @@
+.otw-login-page {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+/* BACKGROUND: baguio image + dark overlay */
+.otw-login-bg {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  background-image:
+    linear-gradient(rgba(10, 6, 30, 0.65), rgba(10, 6, 30, 0.85)),
+    url("../../../assets/baguio-philippines.jpg");
+  /* if needed, try: url("../../../assets/baguio-philippines.jpg"); */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: 0;
+}
+
+/* CONTENT + CARD (same as before) */
+.otw-login-content {
+  position: relative;
+  z-index: 1;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem 1rem;
+}
+
+.otw-login-card {
+  width: 100%;
+  max-width: 380px;
+  border-radius: 32px;
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 22px 55px rgba(24, 11, 60, 0.55);
+  padding: 2rem 1.75rem;
+}
+
+/* LOGO (already working) */
+.otw-logo-bg {
+  width: 84px;
+  height: 84px;
+  border-radius: 24px;
+  margin: 0 auto;
+  background-image: url("../../../assets/logo.png");
+  /* or "../../../assets/1000001590.png" if that is what worked */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  box-shadow: 0 18px 40px rgba(24, 11, 60, 0.45);
+}
+
+/* TEXT */
+.otw-login-title {
+  margin-top: 1rem;
+  font-weight: 800;
+  font-size: 1.6rem;
+  color: #1f1f2e;
+  letter-spacing: 0.02em;
+}
+
+.otw-login-subtitle {
+  margin: 0.2rem 0 0.6rem;
+  font-size: 0.9rem;
+  color: rgba(15, 10, 40, 0.7);
+}
+
+/* INPUTS */
+.otw-input {
+  border-radius: 999px;
+  border: 1px solid rgba(15, 10, 40, 0.18);
+  font-size: 0.95rem;
+}
+
+.otw-input:focus {
+  border-color: #ff9b3a;
+  box-shadow: 0 0 0 0.15rem rgba(255, 155, 58, 0.35);
+}
+
+/* BUTTON */
+.otw-btn-primary {
+  border-radius: 999px;
+  padding: 0.75rem 1rem;
+  border: none;
+  background: linear-gradient(135deg, #ff9b3a 0%, #ffb767 40%, #5a2ea8 100%);
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 0.96rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  box-shadow: 0 16px 36px rgba(24, 11, 60, 0.5);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+}
+
+.otw-btn-primary:hover {
+  filter: brightness(1.05);
+  transform: translateY(-1px);
+  box-shadow: 0 22px 48px rgba(24, 11, 60, 0.6);
+}
+
+.otw-btn-primary:active {
+  transform: translateY(0);
+  box-shadow: 0 12px 26px rgba(24, 11, 60, 0.4);
+}
+
+/* FOOTER */
+.otw-login-footer {
+  font-size: 0.85rem;
+  color: rgba(15, 10, 40, 0.7);
+}
+
+.otw-login-footer .otw-link {
+  margin-left: 0.25rem;
+  color: #ff9b3a;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.otw-login-footer .otw-link:hover {
+  text-decoration: underline;
+}
+
+@media (min-width: 768px) {
+  .otw-login-card {
+    padding: 2.3rem 2.2rem;
+    max-width: 420px;
+  }
+}
